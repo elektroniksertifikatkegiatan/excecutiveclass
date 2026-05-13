@@ -1,0 +1,1 @@
+[13-May-2026 07:14:45 Asia/Jakarta] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/smkx7733/public_html/executiveclass.spegrima.id/admin/guru.php on line 16
